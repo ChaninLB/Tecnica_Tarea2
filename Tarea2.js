@@ -243,7 +243,7 @@ for (let i = 0; i < biblioteca.length; i++) {
     }
 }
 
-/* EJERCICIO #4 */
+/* EJERCICIO #5 */
 
 function Empleado(nombre, departamento, salario, experiencia) {
     this.nombre = nombre;
